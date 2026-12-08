@@ -689,6 +689,16 @@ const Profile39 = () => {
                       <FaGlobe size={26} color="white" />
                     </a>
                   )}
+                  {googleReviewLink && (
+                    <a
+                      href={googleReviewLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-[2px] border-red-500 rounded-full p-3"
+                    >
+                      <FaStar size={26} color="white" />
+                    </a>
+                  )}
                 </div>
 
                 <div className="flex flex-col gap-4">
