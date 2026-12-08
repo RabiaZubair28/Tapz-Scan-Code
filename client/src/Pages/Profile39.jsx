@@ -692,7 +692,7 @@ const Profile39 = () => {
                 </div>
 
                 <div className="flex flex-col gap-4">
-                  {/* {phone01 && (
+                  {phone01 && (
                     <a
                       href={`tel:${phone01}`}
                       target="_blank"
@@ -716,9 +716,9 @@ const Profile39 = () => {
                         ⋮
                       </span>
                     </a>
-                  )} */}
+                  )}
 
-                  {/* {whatsapp01 && (
+                  {whatsapp01 && (
                     <a
                       href={`https://wa.me/${whatsapp01}`}
                       target="_blank"
@@ -798,9 +798,9 @@ const Profile39 = () => {
                         ⋮
                       </span>
                     </a>
-                  )} */}
+                  )} 
 
-                  {/* {youtubeLink && (
+                  {youtubeLink && (
                     <a
                       href={youtubeLink}
                       target="_blank"
@@ -939,9 +939,9 @@ const Profile39 = () => {
                         ⋮
                       </span>
                     </a>
-                  )} */}
+                  )} 
 
-                  {/* {website && (
+                  {website && (
                     <a
                       href={website}
                       target="_blank"
@@ -1053,7 +1053,7 @@ const Profile39 = () => {
                         ⋮
                       </span>
                     </a>
-                  )} */}
+                  )} 
                   {menuLink && (
                     <a
                       href={menuLink}
@@ -1079,7 +1079,7 @@ const Profile39 = () => {
                     </a>
                   )}
 
-                  {/* {profileLink01 && (
+                  {profileLink01 && (
                     <a
                       href={profileLink01}
                       target="_blank"
@@ -1099,35 +1099,6 @@ const Profile39 = () => {
                             dir="rtl"
                           >
                             {profileName01}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-
-                  {whatsapp02 && (
-                    <a
-                      href={`https://wa.me/${whatsapp02}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaWhatsapp size={35} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            WhatsApp واتساب
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {whatsapp02}
                           </p>
                         </div>
                       </div>
@@ -1164,7 +1135,7 @@ const Profile39 = () => {
                         ⋮
                       </span>
                     </a>
-                  )} */}
+                  )} 
                 </div>
 
                 {(img01 != "" ||
