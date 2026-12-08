@@ -639,7 +639,7 @@ const Profile39 = () => {
                       <FaInstagram size={26} color="white" />
                     </a>
                   )}
-                  {/* {twitterLink && (
+                  {twitterLink && (
                     <a
                       href={twitterLink}
                       target="_blank"
@@ -648,15 +648,15 @@ const Profile39 = () => {
                     >
                       <FaXTwitter size={24} color="white" />
                     </a>
-                  )} */}
-                  {whatsapp01 && (
+                  )}
+                  {facebookLink && (
                     <a
-                      href={`https://wa.me/${whatsapp01}`}
+                      href={facebookLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="border-[2px] border-red-500 rounded-full p-3"
                     >
-                      <FaWhatsapp size={26} color="white" />
+                      <FaFacebook size={26} color="white" />
                     </a>
                   )}
                   {tiktokLink && (
@@ -679,14 +679,14 @@ const Profile39 = () => {
                       <FaSnapchatGhost size={26} color="white" />
                     </a>
                   )}
-                  {email && (
+                  {website && (
                     <a
-                      href={`mailto:${email}`}
+                      href={website}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="border-[2px] border-red-500 rounded-full p-3"
                     >
-                      <FaEnvelope size={26} color="white" />
+                      <FaGlobe size={26} color="white" />
                     </a>
                   )}
                 </div>
@@ -745,7 +745,7 @@ const Profile39 = () => {
                   )}
                   {telephone01 && (
                     <a
-                      href={`https://wa.me/${whatsapp01}`}
+                      href={`tel:${telephone01}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
