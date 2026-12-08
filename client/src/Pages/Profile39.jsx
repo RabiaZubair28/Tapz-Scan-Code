@@ -771,26 +771,26 @@ const Profile39 = () => {
                       </span>
                     </a>
                   )}
-                  {instagramLink && (
+                  {catalogueLink && (
                     <a
-                      href={instagramLink}
+                      href={catalogueLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
                     >
                       <div className="flex items-center gap-4 min-w-0">
                         <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaInstagram size={35} color="white" />
+                          <FaShoppingBag size={35} color="white" />
                         </div>
                         <div className="min-w-0 text-left">
                           <p className="text-white font-semibold truncate">
-                            Instagram انستغرام
+                            Pricelist الكتالوج
                           </p>
                           <p
                             className="text-white/80 text-sm truncate"
                             dir="rtl"
                           >
-                            {instagramName}
+                            {catalogueName}
                           </p>
                         </div>
                       </div>
@@ -799,233 +799,6 @@ const Profile39 = () => {
                       </span>
                     </a>
                   )} 
-
-                  {youtubeLink && (
-                    <a
-                      href={youtubeLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaYoutube size={35} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            YouTube يوتيوب
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {youtubeName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {tiktokLink && (
-                    <a
-                      href={tiktokLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaTiktok size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            TikTok تيك توك
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {tiktokName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {twitterLink && (
-                    <a
-                      href={twitterLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaXTwitter size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            X إكس
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {twitterName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {facebookLink && (
-                    <a
-                      href={facebookLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaFacebook size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            Facebook فيسبوك
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {facebookName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {googleReviewLink && (
-                    <a
-                      href={googleReviewLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaStar size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            Google Review تقييمات جوجل
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {googleReviewName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )} 
-
-                  {website && (
-                    <a
-                      href={website}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaGlobe size={30} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            Order through our website الطلب من خلال الموقع
-                            الإلكتروني
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {websiteName}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {email && (
-                    <a
-                      href={email}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaEnvelope size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            Email البريد الإلكتروني
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {email}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-                  {youtubeShortsLink && (
-                    <a
-                      href={youtubeShortsLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaLinkedinIn size={26} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            LinkedIn لينكدإن
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {youtubeShortsLink}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
                   {googleMapLink && (
                     <a
                       href={googleMapLink}
@@ -1054,80 +827,26 @@ const Profile39 = () => {
                       </span>
                     </a>
                   )} 
-                  {menuLink && (
+                  {googleReviewLink && (
                     <a
-                      href={menuLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="w-12 h-12 flex items-center justify-center text-white">
-                        <FaUtensils size={35} color="white" />
-                      </div>
-                      <div className="min-w-0 text-center">
-                        <p className="text-white font-semibold truncate">
-                          Menu قائمة المشروبات
-                        </p>
-                        <p className="text-white/80 text-sm truncate" dir="rtl">
-                          {menuName}
-                        </p>
-                      </div>
-
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-
-                  {profileLink01 && (
-                    <a
-                      href={profileLink01}
+                      href={googleReviewLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
                     >
                       <div className="flex items-center gap-4 min-w-0">
                         <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaGift size={35} color="white" />
+                          <FaStar size={26} color="white" />
                         </div>
                         <div className="min-w-0 text-left">
                           <p className="text-white font-semibold truncate">
-                            Company Profile ملف الشركة
+                            Google Review تقييمات جوجل
                           </p>
                           <p
                             className="text-white/80 text-sm truncate"
                             dir="rtl"
                           >
-                            {profileName01}
-                          </p>
-                        </div>
-                      </div>
-                      <span className="text-white/80 text-2xl leading-none">
-                        ⋮
-                      </span>
-                    </a>
-                  )}
-
-                  {catalogueLink && (
-                    <a
-                      href={catalogueLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
-                    >
-                      <div className="flex items-center gap-4 min-w-0">
-                        <div className="w-12 h-12 flex items-center justify-center text-white">
-                          <FaShoppingBag size={35} color="white" />
-                        </div>
-                        <div className="min-w-0 text-left">
-                          <p className="text-white font-semibold truncate">
-                            Catalogue الكتالوج
-                          </p>
-                          <p
-                            className="text-white/80 text-sm truncate"
-                            dir="rtl"
-                          >
-                            {catalogueName}
+                            {googleReviewName}
                           </p>
                         </div>
                       </div>
@@ -1136,6 +855,34 @@ const Profile39 = () => {
                       </span>
                     </a>
                   )} 
+                  {email && (
+                    <a
+                      href={email}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full flex items-center justify-between gap-3 px-4 py-4 border-2 border-red-500 bg-black "
+                    >
+                      <div className="flex items-center gap-4 min-w-0">
+                        <div className="w-12 h-12 flex items-center justify-center text-white">
+                          <FaEnvelope size={26} color="white" />
+                        </div>
+                        <div className="min-w-0 text-left">
+                          <p className="text-white font-semibold truncate">
+                            Email البريد الإلكتروني
+                          </p>
+                          <p
+                            className="text-white/80 text-sm truncate"
+                            dir="rtl"
+                          >
+                            {email}
+                          </p>
+                        </div>
+                      </div>
+                      <span className="text-white/80 text-2xl leading-none">
+                        ⋮
+                      </span>
+                    </a>
+                  )}
                 </div>
 
                 {(img01 != "" ||
